@@ -1479,7 +1479,7 @@
                     <span class="dot"></span>
                     Utica University • Department of Business and Economics
                 </div>
-                <h2>ECN 241 <span>Executive Boardroom</span> Practice Final</h2>
+                <h2>ECN 241 <span>Executive Boardroom</span> Final</h2>
                 <p class="subtitle">
                     A randomized, comprehensive final exam from your course review pools, with heavy focus on Hypothesis Testing, Probability, and Sampling Distributions.
                 </p>
@@ -1706,7 +1706,7 @@
             </div>
             <div>
                 <div style="font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold-light); font-weight: 700;">
-                    Utica University • Official Practice Final Transcript
+                    Utica University • Official Final Transcript
                 </div>
                 <h2 id="res-headline" style="font-size: 1.55rem; margin-top: 4px;">Exam Graded</h2>
                 <p id="res-subline" style="color: #C7D4E8; font-size: 0.94rem; margin-top: 2px;"></p>
@@ -3115,7 +3115,7 @@ window.addEventListener("popstate", () => {
 window.addEventListener("beforeunload", (e) => {
     if (state.examActive && !state.examSubmitted) {
         e.preventDefault();
-        e.returnValue = "Your ECN 241 Practice Final Exam is still in progress. Leaving now will lose your answers.";
+        e.returnValue = "Your ECN 241 Final Exam is still in progress. Leaving now will lose your answers.";
         return e.returnValue;
     }
 });
@@ -4077,7 +4077,7 @@ function generateAndDownloadPDF(isManualClick = false) {
         doc.setTextColor(255, 255, 255);
         doc.setFont("helvetica", "bold");
         doc.setFontSize(17);
-        doc.text("UTICA UNIVERSITY  |  ECN 241 PRACTICE FINAL EXAM", margin, 36);
+        doc.text("UTICA UNIVERSITY  |  ECN 241 FINAL EXAM", margin, 36);
 
         doc.setFont("helvetica", "normal");
         doc.setFontSize(10.5);
@@ -4211,7 +4211,7 @@ function generateAndDownloadPDF(isManualClick = false) {
                 doc.setFont("helvetica", "bold");
                 doc.setFontSize(8.8);
                 doc.text(
-                    `UTICA UNIVERSITY ECN 241 PRACTICE FINAL  |  ${pdfSafeText(summary.studentName)}  |  ${pdfSafeText(summary.attemptId)}`,
+                    `UTICA UNIVERSITY ECN 241 FINAL  |  ${pdfSafeText(summary.studentName)}  |  ${pdfSafeText(summary.attemptId)}`,
                     margin,
                     19
                 );
@@ -4334,7 +4334,7 @@ function generateAndDownloadPDF(isManualClick = false) {
             .replace(/[^a-zA-Z0-9]+/g, "_")
             .replace(/^_+|_+$/g, "")
             .slice(0, 32) || "Student";
-        const filename = `ECN241_PracticeFinal_${safeFileNamePart}_${summary.attemptId}.pdf`;
+        const filename = `ECN241_Final_${safeFileNamePart}_${summary.attemptId}.pdf`;
 
         doc.save(filename);
 
